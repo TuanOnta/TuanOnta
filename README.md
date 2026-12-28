@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Dzaki
 
-### Full-Stack Developer | Backend Engineering | Software Security
+### Full-Stack Developer | Backend Engineering | Software Security | Cyber Security | Vulnerability Management
 
 I build scalable web applications and backend systems with a strong focus on
 **clean architecture, performance, reliability, and security.**
